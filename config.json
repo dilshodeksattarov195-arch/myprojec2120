@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "tokensarse",
+        "uuid": 2842920,
+        "checksum": "c43iif"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
